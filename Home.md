@@ -82,4 +82,4 @@ $req->send();
 
 # Continue
 
-Please look into the php documentation, you can find in the code to get more information about every request, parameter and options.
+Please look into the PHP documentation, you can find in the code to get more information about every request, parameter and options.
