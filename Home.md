@@ -29,7 +29,7 @@ $pageData = new \ScAnalytics\Core\PageData("Help Page", ["Support", "Help Page O
 echo $analytics->loadJS($pageData);
 ```
 
-### Assets
+## Assets
 
 SCAnalytics also provides JavaScript assets. If you want the combination of server-side and client-side analytics,
 configure the location of the assets in your `composer.json`:
@@ -51,7 +51,32 @@ If you want to use another folder for the assets, configure it in the config:
 
 Learn more about the [Composer Assets Plugin](https://github.com/frontpack/composer-assets-plugin).
 
-### Error handling
+## Error handling
 
 This package has an integration of [Sentry](https://github.com/getsentry/sentry-php), which is optional to use. Errors
 are automatically handled by Sentry and additional information is added.
+
+# Requests
+
+There are some requests, which are specific for one type of Analytics Integration. Almost every request is available in each integration. For example an `GAExceptionRequest` in Google Analytics is implemented using an event in Matomo.
+
+The following requests are automatically handled and the suitable analytics handler is automatically chosen:
+```php
+$analytics = Analytics::get();
+
+$req = $analytics->event(bool $interactive, string $category, string $action, ?string $label = null, ?int $value = null);
+$req = $analytics->exception(?string $description = null, bool $fatal = false);
+$req = $analytics->pageView(?PageData $pageData);
+$req = $analytics->social(string $network, string $action, string $target);
+$req = $analytics->timing(string $group, string $name, int $milliseconds, ?string $label = null);
+$req = $analytics->search(?PageData $pageData, string $keyword, int $results, string $category = "all");
+$req = $analytics->logout();
+$req = $analytics->download(string $fileName, ?int $size = null);
+
+// Don't forget to send the request
+$req->send();
+```
+
+# Continue
+
+Please look into the php documentation, you can find in the code to get more information about every request, parameter and options.
