@@ -29,6 +29,9 @@ $pageData = new \ScAnalytics\Core\PageData("Help Page", ["Support", "Help Page O
 echo $analytics->loadJS($pageData);
 ```
 
+* Configuring [Matomo](https://github.com/Promatur/sc-analytics/wiki/Matomo)
+* Configuring [Google Analytics](https://github.com/Promatur/sc-analytics/wiki/Google-Analytics)
+
 ## Assets
 
 SCAnalytics also provides JavaScript assets. If you want the combination of server-side and client-side analytics,
