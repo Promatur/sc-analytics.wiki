@@ -11,3 +11,14 @@ If you have specified both your Google Analytics IDs and your Matomo endpoint, y
 ```php
 \ScAnalytics\Core\AnalyticsConfig::$preferred = "google analytics";
 ```
+
+# Consent
+
+The Google Analytics JavaScript tracker is deactivated by default. After a user has given consent, it will be activated with the next pageload. Remember to pass the given consent to the `Scope`.
+
+If you want to enable it at an earlier stage, you can do that using the following code:
+
+```javascript
+// Has given consent
+sc_tIDs.forEach(t => window["ga-disable-" + t] = false);
+```
