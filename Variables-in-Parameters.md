@@ -1,4 +1,4 @@
-Some parameters have a changing variable in their key. For example the 'GParameter::$PRODUCTSKU` has the key `pr%p1%id` with `%p1%` being the variable. This is useful, when adding multiple parameters with the same name to a request and happens for example in a lot of eCommerce requests. The event of completing a purchase may contain a varying amount of products, so a parameter with a variable in it is the be best solution.
+Some parameters have a changing variable in their key. For example the `GParameter::$PRODUCTSKU` has the key `pr%p1%id` with `%p1%` being the variable. This is useful, when adding multiple parameters with the same name to a request and happens for example in a lot of eCommerce requests. The event of completing a purchase may contain a varying amount of products, so a parameter with a variable in it is the be best solution.
 
 # Solution
 
