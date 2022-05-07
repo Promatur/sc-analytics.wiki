@@ -1,6 +1,6 @@
 # Getting Started
 
-It is recommended to use SCAnalytics with composer, which is the easiest way to use it. Just add `promatur/sc-analytics`
+It is recommended to use SC-Analytics with composer, which is the easiest way to use it. Just add `promatur/sc-analytics`
 to your projects requirements.
 
 ```shell
@@ -34,7 +34,7 @@ echo $analytics->loadJS($pageData);
 
 ## Assets
 
-SCAnalytics also provides JavaScript assets. If you want the combination of server-side and client-side analytics,
+SC-Analytics also provides JavaScript assets. If you want the combination of server-side and client-side analytics,
 configure the location of the assets in your `composer.json`:
 
 ```json
