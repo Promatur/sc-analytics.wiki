@@ -83,3 +83,10 @@ $req->send();
 # Continue
 
 Please look into the PHP documentation, you can find in the code to get more information about every request, parameter and options.
+
+You can also learn more about...
+
+* [the configuration](https://github.com/Promatur/sc-analytics/wiki/Config),
+* [changing parameters of requests](https://github.com/Promatur/sc-analytics/wiki/Changing-Parameters-of-Requests),
+* [custom page view requests](https://github.com/Promatur/sc-analytics/wiki/Custom-Page-View-Request),
+* [parameters with variables in them](https://github.com/Promatur/sc-analytics/wiki/Variables-in-Parameters).
