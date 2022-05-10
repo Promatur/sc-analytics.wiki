@@ -18,6 +18,7 @@ AnalyticsConfig::$matomoToken = "31d817d2415ae07cb606472bece75662";
 
 // Configure and initialize the analytics system
 AnalyticsConfig::$version = "1.0.0";
+// Important: Implement proper consent management system
 if (($_GET['consent'] ?? '0') === '1') {
     $_SESSION['consent'] = true;
 }
