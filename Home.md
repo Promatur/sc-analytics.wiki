@@ -89,4 +89,5 @@ You can also learn more about...
 * [the configuration](https://github.com/Promatur/sc-analytics/wiki/Config),
 * [changing parameters of requests](https://github.com/Promatur/sc-analytics/wiki/Changing-Parameters-of-Requests),
 * [custom page view requests](https://github.com/Promatur/sc-analytics/wiki/Custom-Page-View-Request),
+* [an example implementation](https://github.com/Promatur/sc-analytics/wiki/Example-Implementation),
 * [parameters with variables in them](https://github.com/Promatur/sc-analytics/wiki/Variables-in-Parameters).
