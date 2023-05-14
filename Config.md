@@ -8,7 +8,8 @@ Global configuration can be done in the `AnalyticsConfig` class.
 |---|---|---|---|
 |`AnalyticsConfig::$debug`|`false`|`true`|Enable debug to send all requests to the debug endpoints of the analytics endpoints.|
 |`AnalyticsConfig::$version`|`null`|`"1.0.0"`|Optional. Specify the version of your own app here.|
-|`AnalyticsConfig::$assets`|`"libraries"`|`"assets"`|Has to be same as `extra.assets-dir` _in the composer.json_.|
+|`AnalyticsConfig::$assets`|`"libraries"`|`"assets"`|Has to be same as `extra.assets-dir` in the _composer.json_.|
+|`AnalyticsConfig::$relativeAssetsPrefix`|`""`|`"my-site/"`|A prefix for the path to the assets. Useful for websites in subdirectories or when composer is not located in the root directory. Include a trailing slash.|
 |`AnalyticsConfig::$preferred`|`"auto"`|`"matomo"`|Your preferred analytics handler. Possible options: 'auto', 'matomo', 'google analytics'.|
 |`AnalyticsConfig::$matomoID`|`""`|`"2"`|Unique Matomo site ID of this website. **Required** for Matomo.|
 |`AnalyticsConfig::$matomoEndpoint`|`""`|`"https://analytics.example.com/"`|URL to the matomo Endpoint without the matomo.php file. **Required** for Matomo.|
